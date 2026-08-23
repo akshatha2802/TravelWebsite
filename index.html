@@ -1,0 +1,64 @@
+<!-- index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Meridian — Journeys Worth the Long Way</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Work+Sans:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="nav" id="siteNav">
+  <div class="nav-inner">
+    <a href="#top" class="brand">
+      <span class="brand-mark" aria-hidden="true">
+        <svg viewBox="0 0 40 40" width="26" height="26">
+          <circle cx="20" cy="20" r="17" fill="none" stroke="currentColor" stroke-width="1.4"/>
+          <path d="M20 4 L23 20 L20 36 L17 20 Z" fill="currentColor"/>
+          <circle cx="20" cy="20" r="2.4" fill="var(--paper)"/>
+        </svg>
+      </span>
+      Meridian
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#about" class="nav-link">About</a>
+      <a href="#itineraries" class="nav-link">Itineraries</a>
+      <a href="#contact" class="nav-link">Contact</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Toggle navigation menu">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- HERO -->
+  <section class="hero" id="top">
+    <div class="hero-vignette" aria-hidden="true"></div>
+    <div class="coord-ticker" aria-hidden="true">
+      <div class="coord-track">
+        <span>41°53′N 12°29′E — ROME</span>
+        <span>35°01′N 135°46′E — KYOTO</span>
+        <span>31°37′N 7°59′W — MARRAKECH</span>
+        <span>64°08′N 21°56′W — REYKJAVÍK</span>
+        <span>50°49′S 73°02′W — PATAGONIA</span>
+        <span>26°55′N 75°49′E — JAIPUR</span>
+        <span>41°53′N 12°29′E — ROME</span>
+        <span>35°01′N 135°46′E — KYOTO</span>
+        <span>31°37′N 7°59′W — MARRAKECH</span>
+        <span>64°08′N 21°56′W — REYKJAVÍK</span>
+      </div>
+    </div>
+
+    <div class="hero-content">
+      <p class="eyebrow">Est. — Journeys Mapped by Hand</p>
+      <h1 class="hero-title">The world is wide.<br><em>Go the long way.</em></h1>
